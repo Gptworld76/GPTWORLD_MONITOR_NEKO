@@ -1,0 +1,1 @@
+{"name":"gptworld-monitor-neko","version":"3.7.0","type":"module","engines":{"node":">=20"},"scripts":{"start":"node index.js"},"dependencies":{"@fastify/static":"^7.0.4","fastify":"^4.28.1","grammy":"^1.30.0"}}
