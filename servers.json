@@ -1,8 +1,0 @@
-[
- {"id": "velocity", "name": "Велосити", "host": "f1.rustix.me", "port": 38147, "type": "velocity", "panel_id": "", "enabled": true, "desc": "прокси"},
- {"id": "anarchy", "name": "Анархия", "host": "f1.rustix.me", "port": 31656, "type": "paper", "panel_id": "", "restart_at": "06:00", "enabled": true},
- {"id": "anarchy1", "name": "Анархия1", "host": "f1.rustix.me", "port": 33243, "type": "paper", "panel_id": "", "restart_at": "06:10", "enabled": true, "desc": "клан анархия"},
- {"id": "hub", "name": "Хаб", "host": "f1.rustix.me", "port": 39881, "type": "paper", "panel_id": "", "enabled": true, "desc": "лобби"},
- {"id": "survival", "name": "Выживание", "host": "f1.rustix.me", "port": 40269, "type": "paper", "panel_id": "", "restart_at": "06:20", "enabled": true},
- {"id": "new", "name": "Новый", "host": "f1.rustix.me", "port": 40545, "type": "paper", "panel_id": "", "enabled": false}
-]
